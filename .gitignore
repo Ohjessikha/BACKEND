@@ -1,0 +1,25 @@
+# Build
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.properties
+application-secret*.properties
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
